@@ -1,0 +1,14 @@
+# local settings
+config/paths.yaml
+
+# data that is not ours to share or is rebuilt by the pipeline
+data/validation/
+data/lake_geneva_hydrolakes.geojson
+data/*.nc
+
+# outputs
+results/
+
+# Python
+__pycache__/
+*.pyc

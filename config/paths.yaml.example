@@ -1,0 +1,12 @@
+# Data folders. Copy this file to paths.yaml and enter your own paths.
+
+data:
+  level1: "/path/to/thetis/thetis-multi-instrument-profiler/data/Level1"
+  level2: "/path/to/thetis/thetis-multi-instrument-profiler/data/Level2"
+
+idronaut: "/path/to/idronaut-automatic-profiler/data/Level2"
+meteo: "/path/to/Meteostation/data/Level1"
+heatflux: "/path/to/fluxes/data/Level3"
+
+mooring:
+  temperature_chain: "/path/to/thermister-chain/data/Level2"
